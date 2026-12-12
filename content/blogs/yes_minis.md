@@ -1,8 +1,16 @@
 ---
 title: "Can One Be Slightly Moral?"
 date: 2026-10-12
-tags: [philosophy, morality, absurdism, free-will, political-philosophy]
-description: "On moral categories, imperfect agents, collective responsibility, and the possibility of becoming slightly better without knowing what morality ultimately is."
+draft: false
+description: "An essay on moral categories, imperfect agents, collective responsibility, and whether people can become better without knowing what morality ultimately is."
+summary: "Why moral judgments may fit actions better than whole people or societies."
+tags:
+  - "philosophy"
+  - "ethics"
+  - "morality"
+  - "absurdism"
+  - "free-will"
+  - "political-philosophy"
 ---
 
 # Can One Be Slightly Moral?

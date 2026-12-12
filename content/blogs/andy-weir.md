@@ -1,10 +1,15 @@
 ---
-
 title: "My Andy Weir Conundrum: I Buy The Martian. I Don’t Buy Project Hail Mary"
 date: 2026-10-06
-tags: ["movies", "science-fiction"]
 draft: false
-------------
+description: "A comparison of The Martian and Project Hail Mary, arguing that science fiction should distinguish open questions in physics from well-tested constraints."
+summary: "Why The Martian feels scientifically grounded while Project Hail Mary does not."
+tags:
+  - "science-fiction"
+  - "literature"
+  - "physics"
+  - "andy-weir"
+---
 
 # My Andy Weir Conundrum: I Buy The Martian. I Don’t Buy Project Hail Mary
 

@@ -2,18 +2,16 @@
 title: "Blade Runner 2049: The Absurdity of Wanting to Be Special"
 date: 2026-10-25
 draft: false
+description: "An essay on existential longing, the desire to be special, and Blade Runner 2049’s unsettling relationship between virtue, meaning, and an indifferent universe."
+summary: "K’s search for significance meets an absurdist universe that refuses to make him special."
 tags:
-  - Blade Runner 2049
-  - Science Fiction
-  - Existentialism
-  - Absurdism
-  - Philosophy
-  - Nihilism
-  - Meaning of Life
-categories:
-  - Film
-  - Philosophy
-description: "On existential longing, the absurdity of wanting to be special, and Blade Runner 2049's unsettling relationship between virtue, meaning, and an indifferent universe."
+  - "film"
+  - "science-fiction"
+  - "existentialism"
+  - "absurdism"
+  - "philosophy"
+  - "nihilism"
+  - "meaning-of-life"
 ---
 
 Blade Runner 2049: The Absurdity of Wanting to Be Special

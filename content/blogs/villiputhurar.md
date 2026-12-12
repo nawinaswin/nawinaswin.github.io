@@ -1,10 +1,17 @@
 ---
 title: "The Perfect Cosmic Equation: Why Karna’s Death Is the Ultimate Triumph of Determinism"
-date: 2026-10-26T17:05:00-04:00
+date: 2026-10-26
 draft: false
-tags: ["Mahabharata", "Philosophy", "Determinism", "Karna", "Tamil Literature", "Mythology"]
-categories: ["Essays", "Cultural Studies"]
-summary: "An analytical deep dive into the 1,500-year evolution between the Sanskrit and Tamil Mahabharata, exploring how Karna’s absolute lack of an ego of possession transforms his tragic end into a flawless, deterministic cosmic necessity."
+description: "An interpretation of Karna’s death in the Villiputhurar Mahabharata, where radical generosity and divine foreknowledge turn tragedy into a deterministic necessity."
+summary: "How Karna’s gift of his merit reframes his death as part of a deterministic cosmic order."
+tags:
+  - "mahabharata"
+  - "tamil-literature"
+  - "mythology"
+  - "determinism"
+  - "philosophy"
+  - "karna"
+  - "cultural-studies"
 ---
 
 # The Perfect Cosmic Equation: Why Karna’s Death Is the Ultimate Triumph of Determinism

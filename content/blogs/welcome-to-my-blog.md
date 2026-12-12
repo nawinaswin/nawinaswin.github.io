@@ -1,10 +1,14 @@
 ---
-
 title: "Welcome to My Blog"
 date: 2021-02-27
-tags: ["meta", "hugo"]
 draft: false
-------------
+description: "An imaginative introduction to the blog, using spacetime and gravitational waves as a metaphor for how each interaction leaves a trace."
+summary: "A poetic introduction to the blog’s image of life as a fabric shaped by every interaction."
+tags:
+  - "meta"
+  - "creative-writing"
+  - "personal"
+---
 
 # Welcome to the Fabric
 

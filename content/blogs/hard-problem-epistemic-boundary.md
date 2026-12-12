@@ -1,6 +1,15 @@
 ---
 title: "The Hard Problem May Be a Question Asked From the Wrong Side of the Epistemic Boundary"
 date: 2023-08-31
+draft: false
+description: "A thought experiment about determinism, consciousness, and whether subjective experience can be understood beyond the epistemic limits of a conscious observer."
+summary: "Can the hard problem of consciousness be approached from outside the observer’s own epistemic boundary?"
+tags:
+  - "consciousness"
+  - "philosophy-of-mind"
+  - "determinism"
+  - "epistemology"
+  - "neuroscience"
 ---
 
 The thought process develops as an attempt to attack the hard problem of consciousness by temporarily accepting its opposite assumptions and examining what follows.

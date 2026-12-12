@@ -1,8 +1,15 @@
 ---
 title: "Alexandria, Hoboken: The Doppelgängers"
 date: 2025-05-23
-tags: ["Alexandria", "Hoboken", "urban-geography", "cities", "personal-observations"]
 draft: false
+description: "A personal comparison of Hoboken and Old Town Alexandria, focusing on their compact grids, riverfronts, transit connections, and local identities."
+summary: "A personal observation about the urban parallels between Hoboken and Old Town Alexandria."
+tags:
+  - "alexandria"
+  - "hoboken"
+  - "urban-geography"
+  - "cities"
+  - "personal-observations"
 ---
 
 Alexandria, Hoboken: The Doppelgängers

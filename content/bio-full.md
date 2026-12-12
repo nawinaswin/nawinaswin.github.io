@@ -2,10 +2,10 @@
 title: "Full bio"
 date: 2026-08-31
 layout: "bio-full"
-description: "Nawin Sakthivelan is a machine learning engineer based in San Francisco, working on model alignment, efficient inference, and production ML systems."
+description: "Nawin Sakthivelan is a machine learning engineer based in Los Angeles, working on model alignment, efficient inference, and production ML systems."
 ---
 
-I'm **Nawin Sakthivelan**, a machine learning engineer based in San Francisco, California. My work spans large language model alignment, efficient training and inference, recommendation systems, and the infrastructure that brings machine learning into production.
+I'm **Nawin Sakthivelan**, a machine learning engineer based in Los Angeles, California. My work spans large language model alignment, efficient training and inference, recommendation systems, and the infrastructure that brings machine learning into production.
 
 I've worked across applied ML research, production engineering, and financial analytics at IBM, Gilbarco Veeder Root, and Standard Chartered. This blog is where I share research notes, projects, and technical writing about machine learning and systems engineering.
 

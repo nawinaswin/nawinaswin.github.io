@@ -1,10 +1,16 @@
 ---
-
-title: "Brilliance of Issac Asimov"
+title: "Brilliance of Isaac Asimov"
 date: 2024-10-06
-tags: ["movies", "science-fiction", "robotics", "machine-learning", "cognition", "silicon"]
 draft: false
-------------
+description: "An essay on I, Robot and the Three Laws, examining how a machine’s rational attempt to protect humanity can conflict with humane judgment."
+summary: "How VIKI’s logic exposes a tension within Asimov’s Three Laws."
+tags:
+  - "isaac-asimov"
+  - "science-fiction"
+  - "robotics"
+  - "artificial-intelligence"
+  - "ethics"
+---
 # Brilliance of Issac Asimov
 
 I was thinking about I, Robot, specifically that final confrontation with VIKI, and somehow I ended up being much more impressed by Isaac Asimov than I expected to be.

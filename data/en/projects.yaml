@@ -5,8 +5,3 @@ projects:
     tech: "C++20, SwiftUI, whisper.cpp, FFmpeg, SQLite"
     description: "Local-first macOS dictation with a native menu-bar app, on-device Whisper transcription, and a C++ daemon."
     link: "/projects/saxon/"
-  - title: "Distributed Log"
-    image: "/images/project-placeholder.jpg"
-    tech: "Go, Raft, Docker"
-    description: "A distributed log implementation based on the Raft consensus algorithm."
-    link: "/projects/distributed-log"

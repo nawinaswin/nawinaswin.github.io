@@ -1,9 +1,16 @@
 ---
-title: “Dutch Date”
+title: "Dutch Date"
 date: 2022-10-23
 draft: false
-description: “Who pays, who owes, and who gets to call it a preference?”
-tags: [“personal”, “dating”, “feminism”, “philosophy”]
+description: "An essay on first-date payment norms, asking how personal preference, social pressure, gender expectations, and incentives shape consent."
+summary: "Who pays on a date, and how do social norms shape what each person considers a free choice?"
+tags:
+  - "dating"
+  - "gender"
+  - "feminism"
+  - "social-norms"
+  - "game-theory"
+  - "philosophy"
 ---
 
 Dutch Date

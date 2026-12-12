@@ -1,10 +1,16 @@
 ---
-
-title: "Brilliance of Issac Asimov: Part II"
+title: "Brilliance of Isaac Asimov: Part II"
 date: 2024-12-06
-tags: ["movies", "science-fiction", "robotics", "machine-learning", "cognition", "silicon"]
 draft: false
-------------
+description: "An exploration of the moral assumptions in Asimov’s Three Laws, especially the privileged status they give to individual humans and humanity."
+summary: "Why do Asimov’s robots owe moral priority to humans?"
+tags:
+  - "isaac-asimov"
+  - "science-fiction"
+  - "robotics"
+  - "artificial-intelligence"
+  - "ethics"
+---
 
 # Isaac Asimov, Part II: Why the Fuck Are Humans Privileged?
 
